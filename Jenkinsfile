@@ -5,7 +5,7 @@ pipeline {
         stage('Compile Java') {
             steps {
                 echo 'Compiling Java file...'
-                sh 'javac HelloWorld.java'
+                sh 'javac SimpleJava.java'
             }
         }
     }
